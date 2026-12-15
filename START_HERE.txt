@@ -1,0 +1,31 @@
+ML INTELLIGENCE LAB - UPDATED ASSIGNMENT VERSION
+
+IMPORTANT: This ZIP is flat. After extracting it, app.py is directly inside the extracted folder.
+
+WINDOWS STEPS
+1. Extract all files into a new folder, for example:
+   C:\Users\HP\Downloads\ML_Intelligence_Lab_Assignment2
+2. Open PowerShell in that exact folder (the folder that contains app.py).
+3. Check the files:
+   dir
+   You must see app.py, requirements.txt, core and views.
+4. Install dependencies (only needed once):
+   python -m pip install -r requirements.txt
+5. Start the simulator:
+   python -m streamlit run app.py
+6. Open the local address shown in PowerShell, usually:
+   http://localhost:8501
+
+IF YOU SEE "File does not exist: app.py":
+You are in the wrong folder. Run:
+   dir
+If app.py is not listed, use cd to enter the extracted project folder, then run the command again.
+
+THEME
+The existing blue / purple / white colour scheme has been preserved.
+
+ASSIGNMENT SCOPE
+The separate Random Forest Learning Lab has been removed from navigation because the official assignment requires Random Forest as one of the six algorithms, not a separate from-scratch teaching module. Random Forest remains available in Model Selection and Model Benchmarking.
+
+NOTE
+The case datasets are synthetic teaching datasets generated to match the case profiles. The Stage-2 problems are deliberately staged; model training and displayed metrics are calculated by scikit-learn from predictions.
